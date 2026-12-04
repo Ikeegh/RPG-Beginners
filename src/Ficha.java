@@ -183,7 +183,10 @@ public class Ficha {
     }
 
     public void setNivel(int nivel) throws DadosInvalidoException {
-        //Laura tinha me explicado como o nível iria subir, mas acabei esquecendo o que ela me disse :/
+         if (nivel < 0) {
+            throw new DadosInvalidoException("Valores negativos não são aceitos");
+        }
+        this.nivel = nivel;
     }
 
     public void editarAtributos(int hp, int forca, int destreza, int constituicao, int inteligencia,
