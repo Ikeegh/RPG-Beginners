@@ -71,70 +71,42 @@ public class Ficha {
     }
 
     public int getLuta() {
-        int forca = getForca();
-        if (forca == 1) {
-            return forca - 5;
-        }
-        if (forca == 2 || forca == 3) {
-            return forca - 4;
-        }
-        if (forca == 4 || forca == 5) {
-            return forca - 3;
-        }
-        if (forca == 6 || forca == 7) {
-            return forca - 2;
-        }
-        if (forca == 8 || forca == 9) {
-            return forca - 1;
-        }
-        if (forca == 10 || forca == 11) {
-            return 0;
-        }
-        if (forca == 12 || forca == 13) {
-            return forca + 1;
-        }
-        if (forca == 14 || forca == 15) {
-            return forca + 2;
-        } else {
-            return forca = 20;
-        }
-
+        return calcularBonus(forca);
     }
-
     public int getAgilidade() {
-        return agilidade;
+        return calcularBonus(destreza);
     }
 
-    public int getAtuacaoo() {
-        return atuacao;
+    public int getAtuacao() {
+        return calcularBonus(carisma);
     }
 
     public int getAtletismo() {
-        return atletismo;
+        return calcularBonus(forca);
     }
 
     public int getPercepcao() {
-        return percepcao;
+        return calcularBonus(sabedoria);
     }
 
     public int getAutoridade() {
-        return autoridade;
+        return calcularBonus(carisma);
     }
 
     public int getIntuicao() {
-        return intuicao;
+        return calcularBonus(sabedoria);
     }
 
     public int getResistencia() {
-        return resistencia;
+        return calcularBonus(constituicao);
     }
 
     public int getInvestigacao() {
-        return investigacao;
+        return calcularBonus(inteligencia);
     }
 
     public int getPontaria() {
-        return pontaria;
+        return calcularBonus(destreza);
     }
 
     public String getAparencia() {
@@ -162,50 +134,50 @@ public class Ficha {
     }
 
     public void setHP(int hp) throws DadosInvalidoException {
-        if (hp < 0 || hp > 10) {
-            throw new DadosInvalidoException("HP deve estar entre 0 e 10");
+        if (hp < 0) {
+            throw new DadosInvalidoException("Valores negativos não são aceitos");
         }
         this.hp = hp;
     }
 
     public void setForca(int forca) throws DadosInvalidoException {
-        if (forca < 0 || forca > 10) {
-            throw new DadosInvalidoException("Força deve estar entre 0 e 10");
+        if (forca < 0) {
+            throw new DadosInvalidoException("Valores negativos não são aceitos");
         }
         this.forca = forca;
     }
 
     public void setDestreza(int destreza) throws DadosInvalidoException {
-        if (forca < 0 || destreza > 10) {
-            throw new DadosInvalidoException("Destreza deve estar entre 0 e 10");
+        if (destreza < 0) {
+            throw new DadosInvalidoException("Valores negativos não são aceitos");
         }
         this.destreza = destreza;
     }
 
     public void setConstituicao(int constituicao) throws DadosInvalidoException {
-        if (constituicao < 0 || constituicao > 10) {
-            throw new DadosInvalidoException("Destreza deve estar entre 0 e 10");
+        if (constituicao < 0) {
+            throw new DadosInvalidoException("Valores negativos não são aceitos");
         }
         this.constituicao = constituicao;
     }
 
     public void setInteligencia(int inteligencia) throws DadosInvalidoException {
-        if (inteligencia < 0 || inteligencia > 10) {
-            throw new DadosInvalidoException("Inteligencia deve estar entre 0 e 10");
+        if (inteligencia < 0) {
+            throw new DadosInvalidoException("Valores negativos não são aceitos");
         }
         this.inteligencia = inteligencia;
     }
 
     public void setSabedoria(int sabedoria) throws DadosInvalidoException {
-        if (sabedoria < 0 || sabedoria > 10) {
-            throw new DadosInvalidoException("Sabedoria deve estar entre 0 e 10");
+        if (sabedoria < 0) {
+            throw new DadosInvalidoException("Valores negativos não são aceitos");
         }
         this.sabedoria = sabedoria;
     }
 
     public void setCarisma(int carisma) throws DadosInvalidoException {
-        if (carisma < 0 || carisma > 10) {
-            throw new DadosInvalidoException("Carisma deve estar entre 0 e 10");
+        if (carisma < 0) {
+            throw new DadosInvalidoException("Valores negativos não são aceitos");
         }
         this.carisma = carisma;
     }
@@ -242,4 +214,31 @@ public class Ficha {
         anotacoes.add(nota);
     }
 
+    private int calcularBonus(int valor) {
+        if (valor <= 1) {
+            return -5;
+        }
+        if (valor <= 3) {
+            return -4;
+        }
+        if (valor <= 5) {
+            return -3;
+        }
+        if (valor <= 7) {
+            return -2;
+        }
+        if (valor <= 9) {
+            return -1;
+        }
+        if (valor <= 11) {
+            return 0;
+        }
+        if (valor <= 13) {
+            return 1;
+        }
+        if (valor <= 15) {
+            return 2;
+        }
+        return 3; 
+    }
 }
