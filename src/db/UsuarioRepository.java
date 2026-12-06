@@ -8,7 +8,7 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.Optional;
 
-public class UsuarioRepository {
+public class UsuarioRepository implements Repositorio<Usuario> {
 
     public void criar(String nome, String senha) {
         try (Connection c = Banco.conectar()) {
@@ -42,6 +42,22 @@ public class UsuarioRepository {
                 }
             }
             return Optional.empty();
+        } catch (SQLException e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    @Override
+    public Optional<Usuario> buscarPorId(long id) {
+        try (Connection c = Banco.conectar();
+             PreparedStatement ps = c.prepareStatement("SELECT id, nome FROM usuario WHERE id = ?")) {
+            ps.setLong(1, id);
+            try (ResultSet rs = ps.executeQuery()) {
+                if (rs.next()) {
+                    return Optional.of(new Usuario(rs.getLong("id"), rs.getString("nome")));
+                }
+                return Optional.empty();
+            }
         } catch (SQLException e) {
             throw new RuntimeException(e);
         }

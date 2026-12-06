@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.TextArea?>
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.VisualizarCampanhaController">
+   <top>
+      <VBox alignment="TOP_CENTER" prefHeight="109.0" prefWidth="600.0" style="-fx-background-color: #231c31;" BorderPane.alignment="TOP_RIGHT">
+         <children>
+            <HBox alignment="TOP_RIGHT" prefHeight="100.0" prefWidth="200.0" style="-fx-border-color: black; -fx-border-width: 2 2 2 5; -fx-background-color: white;">
+               <children>
+                  <VBox alignment="CENTER" prefHeight="100.0" prefWidth="459.0" style="-fx-background-color: #522D60; -fx-background-image: url('https://github.com/Ikeegh/RPG-Beginners/blob/main/src/img/PerfilCampanha.jpeg?raw=true'); -fx-background-position: center; -fx-background-size: 200%;">
+                     <children>
+                        <Label fx:id="lblNomeCampanha" maxWidth="1.7976931348623157E308" prefHeight="44.0" prefWidth="125.0" text="Nome da Campanha" textFill="WHITE">
+                           <padding>
+                              <Insets left="10.0" />
+                           </padding>
+                           <font>
+                              <Font name="Comic Sans MS Bold" size="24.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="lblMestre" maxWidth="1.7976931348623157E308" text="Nome do Mestre" textFill="WHITE">
+                           <padding>
+                              <Insets left="10.0" />
+                           </padding>
+                           <font>
+                              <Font name="Comic Sans MS Bold Italic" size="12.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER" prefHeight="100.0" prefWidth="142.0" spacing="5.0" style="-fx-background-color: #522D60; -fx-border-color: black; -fx-border-width: 0 0 0 2;">
+                     <children>
+                        <Button fx:id="btnCodigo" mnemonicParsing="false" onAction="#mostrarCodigo" prefHeight="25.0" prefWidth="120.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-color: grey; -fx-background-radius: 5; -fx-border-radius: 5;" text="Código de Convite" textFill="WHITE">
+                           <font>
+                              <Font name="Comic Sans MS Bold" size="11.5" />
+                           </font></Button>
+                        <Button fx:id="btnEditar" mnemonicParsing="false" onAction="#editar" prefHeight="25.0" prefWidth="120.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-color: grey; -fx-background-radius: 5; -fx-border-radius: 5;" text="Editar" textFill="WHITE">
+                           <font>
+                              <Font name="Comic Sans MS Bold" size="12.0" />
+                           </font></Button>
+                        <Button mnemonicParsing="false" onAction="#voltar" prefHeight="25.0" prefWidth="120.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-color: grey; -fx-background-radius: 5; -fx-border-radius: 5;" text="Voltar" textFill="WHITE">
+                           <font>
+                              <Font name="Comic Sans MS Bold" size="12.0" />
+                           </font></Button>
+                     </children>
+                     <padding>
+                        <Insets bottom="5.0" top="5.0" />
+                     </padding>
+                  </VBox>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </top>
+   <left>
+      <VBox prefHeight="349.0" prefWidth="165.0" BorderPane.alignment="CENTER">
+         <children>
+            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" prefHeight="320.0" prefWidth="165.0" style="-fx-background: #231c31; -fx-background-color: #231c31;" vbarPolicy="ALWAYS">
+               <content>
+                  <VBox prefWidth="153.0" spacing="5.0" style="-fx-background-color: #231c31;">
+                     <children>
+                        <HBox alignment="CENTER_LEFT" spacing="5.0">
+                           <children>
+                              <Label alignment="CENTER" maxWidth="1.7976931348623157E308" prefWidth="116.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="Área de Rolagem" textFill="WHITE" HBox.hgrow="ALWAYS">
+                                 <font>
+                                    <Font name="Comic Sans MS Bold" size="12.0" />
+                                 </font>
+                              </Label>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaDados" prefHeight="0.0" prefWidth="22.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?" textFill="WHITE">
+                                 <font>
+                                    <Font size="9.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets right="6.0" />
+                                 </HBox.margin></Button>
+                           </children>
+                        </HBox>
+                        <HBox spacing="5.0">
+                           <children>
+                              <ComboBox fx:id="comboDado" prefWidth="68.0" style="-fx-background-color: white;" />
+                              <TextField fx:id="campoBonus" prefWidth="70.0" promptText="Bônus (+2)" style="-fx-background-color: white;">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="11.5" />
+                                 </font></TextField>
+                           </children>
+                        </HBox>
+                        <Button mnemonicParsing="false" onAction="#rolar" prefWidth="143.0" style="-fx-background-color: white;" text="Rolar">
+                           <font>
+                              <Font name="Comic Sans MS Bold" size="12.0" />
+                           </font></Button>
+                        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" style="-fx-background-color: rgba(255,255,255,0.5); -fx-background-radius: 5; -fx-border-radius: 5;" text="Rolagens da mesa:" textFill="WHITE">
+                           <font>
+                              <Font name="Comic Sans MS Bold" size="12.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets right="6.0" />
+                           </VBox.margin></Label>
+                        <VBox fx:id="listaRolagens" spacing="4.0" />
+                     </children>
+                     <padding>
+                        <Insets left="4.0" top="5.0" />
+                     </padding>
+                     <opaqueInsets>
+                        <Insets />
+                     </opaqueInsets>
+                  </VBox>
+               </content>
+            </ScrollPane>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <VBox prefHeight="349.0" prefWidth="315.0" BorderPane.alignment="CENTER">
+         <children>
+            <HBox alignment="CENTER" prefHeight="30.0" prefWidth="435.0" style="-fx-background-color: #231c31;">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#mostrarJogadores" prefHeight="29.0" prefWidth="218.0" style="-fx-background-radius: 10; -fx-background-color: rgba(255,255,255,0.5); -fx-border-color: black; -fx-border-radius: 10;" text="&gt;Lista de Jogadores" textFill="WHITE">
+                     <font>
+                        <Font name="Comic Sans MS Bold" size="12.0" />
+                     </font></Button>
+                  <Button mnemonicParsing="false" onAction="#mostrarAnotacoes" prefHeight="29.0" prefWidth="220.0" style="-fx-background-radius: 10; -fx-background-color: rgba(255,255,255,0.5); -fx-border-color: black; -fx-border-radius: 10;" text="&gt;Anotações" textFill="WHITE">
+                     <font>
+                        <Font name="Comic Sans MS Bold" size="12.0" />
+                     </font></Button>
+               </children>
+               <padding>
+                  <Insets bottom="3.0" />
+               </padding>
+            </HBox>
+            <StackPane VBox.vgrow="ALWAYS">
+               <children>
+                  <ScrollPane fx:id="painelJogadores" hbarPolicy="NEVER" prefHeight="321.0" prefWidth="435.0" style="-fx-background: #2c2a55; -fx-background-color: #2c2a55;">
+                     <content>
+                        <VBox fx:id="listaJogadores" prefWidth="421.0" spacing="20.0" style="-fx-background-color: #2c2a55;">
+                           <padding>
+                              <Insets left="20.0" top="20.0" />
+                           </padding>
+                        </VBox>
+                     </content>
+                  </ScrollPane>
+                  <TextArea fx:id="campoAnotacoes" managed="false" promptText="Suas anotações sobre esta campanha..." style="-fx-control-inner-background: #2c2a55; -fx-text-fill: white; -fx-background-color: #2c2a55;" visible="false" wrapText="true" />
+               </children>
+            </StackPane>
+         </children>
+      </VBox>
+   </center>
+</BorderPane>

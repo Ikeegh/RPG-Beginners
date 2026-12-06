@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="82.0" prefWidth="340.0" style="-fx-background-color: grey; -fx-background-image: url('https://github.com/Ikeegh/RPG-Beginners/blob/main/src/img/Ficha.jpeg?raw=true'); -fx-background-position: center; -fx-background-size: 165%;" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CartaoJogadorController">
+    <children>
+        <Button fx:id="btnFicha" mnemonicParsing="false" onAction="#abrirFicha" prefHeight="148.0" prefWidth="22.0" text="▶" />
+        <VBox alignment="CENTER_RIGHT" prefHeight="82.0" prefWidth="321.0">
+            <children>
+                <Label fx:id="lblPersonagem" maxWidth="1.7976931348623157E308" prefHeight="20.0" prefWidth="319.0" style="-fx-background-color: rgba(0,0,0, 0.5);" text="Personagem" textFill="WHITE">
+                    <padding>
+                        <Insets left="10.0" />
+                    </padding>
+                </Label>
+                <HBox alignment="CENTER_LEFT" prefHeight="38.0" prefWidth="318.0" spacing="8.0">
+                    <children>
+                        <Button fx:id="btnMenosHp" mnemonicParsing="false" onAction="#diminuirHp" text="-" />
+                        <Label fx:id="lblHp" text="HP" textFill="#ffb5b5" />
+                        <Button fx:id="btnMaisHp" mnemonicParsing="false" onAction="#aumentarHp" text="+">
+                     <HBox.margin>
+                        <Insets right="10.0" />
+                     </HBox.margin></Button>
+                  <Button fx:id="btnMenosNivel" mnemonicParsing="false" onAction="#diminuirNivel" text="-" />
+                  <Label fx:id="lblNivel" text="Nivel" textFill="#7fff7b" />
+                  <Button fx:id="btnMaisNivel" mnemonicParsing="false" onAction="#aumentarNivel" text="+" />
+                    </children>
+                </HBox>
+            <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="btnMenosDefesa" mnemonicParsing="false" onAction="#diminuirDefesa" text="-" />
+                  <Label fx:id="lblDefesa" text="Defesa" textFill="#c4e9ff" />
+                  <Button fx:id="btnMaisDefesa" mnemonicParsing="false" onAction="#aumentarDefesa" text="+">
+                     <HBox.margin>
+                        <Insets right="10.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+               <VBox.margin>
+                  <Insets top="5.0" />
+               </VBox.margin>
+            </HBox>
+                <Button fx:id="btnRemover" mnemonicParsing="false" onAction="#remover" prefHeight="26.0" prefWidth="30.0" text="✖" />
+            </children>
+        </VBox>
+    </children>
+</HBox>

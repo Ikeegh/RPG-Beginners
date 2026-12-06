@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SessaoController">
+   <children>
+      <HBox prefHeight="139.0" prefWidth="600.0" style="-fx-background-color: #F9962D;">
+         <children>
+            <HBox alignment="BOTTOM_LEFT" prefHeight="138.0" prefWidth="600.0" style="-fx-background-size: 165%; -fx-background-image: url('https://github.com/Ikeegh/RPG-Beginners/blob/main/src/img/PerfilFicha.jpeg?raw=true'); -fx-background-position: center; -fx-border-color: #905935; -fx-border-width: 2 15 2 15;">
+               <children>
+                  <Region prefHeight="138.0" prefWidth="138.0" />
+                  <VBox alignment="BOTTOM_LEFT" prefHeight="134.0" prefWidth="321.0">
+                     <children>
+                        <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="Perfil de:">
+                           <font>
+                              <Font name="Comic Sans MS Italic" size="14.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </Text>
+                        <HBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="18.0" prefWidth="462.0">
+                           <children>
+                              <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="\@" wrappingWidth="25.4609375">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="24.0" />
+                                 </font>
+                              </Text>
+                              <Label fx:id="usuario" prefHeight="0.0" prefWidth="408.0" text="Label" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="24.0" />
+                                 </font>
+                                 <padding>
+                                    <Insets bottom="20.0" />
+                                 </padding>
+                              </Label>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="134.0" prefWidth="137.0" spacing="10.0">
+                     <children>
+                        <Button fx:id="abaFichas" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarFichas" prefWidth="100.0" style="-fx-background-color: rgba(0,0,0,0.5); -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: rgba(0,0,0, 0.2);" text="Fichas" textFill="WHITE">
+                           <font>
+                              <Font name="Comic Sans MS" size="12.0" />
+                           </font>
+                        </Button>
+                        <Button fx:id="abaCampanhas" maxWidth="-Infinity" mnemonicParsing="false" onAction="#irParaCampanhas" prefWidth="100.0" style="-fx-background-color: rgba(0,0,0,0.5); -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: rgba(0,0,0, 0.2);" text="Campanhas" textFill="WHITE">
+                           <font>
+                              <Font name="Comic Sans MS" size="12.0" />
+                           </font>
+                        </Button>
+                        <Button fx:id="sair" maxWidth="-Infinity" mnemonicParsing="false" onAction="#deslogar" prefWidth="100.0" style="-fx-background-color: rgba(0,0,0,0.5); -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: rgba(0,0,0, 0.2);" text="Sair" textFill="WHITE">
+                           <font>
+                              <Font name="Comic Sans MS" size="12.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+         </children></HBox>
+      <BorderPane prefHeight="262.0" prefWidth="600.0">
+         <top>
+            <Pane prefHeight="20.0" prefWidth="600.0" style="-fx-background-color: #4B2E1B; -fx-border-color: black; -fx-border-width: 0 0 1 0;" BorderPane.alignment="CENTER" />
+         </top>
+         <left>
+            <Pane prefHeight="242.0" prefWidth="27.0" style="-fx-background-color: #4B2E1B; -fx-border-color: black; -fx-border-width: 0 1 0 0;" BorderPane.alignment="CENTER" />
+         </left>
+         <right>
+            <Pane prefHeight="242.0" prefWidth="27.0" style="-fx-background-color: #4B2E1B; -fx-border-color: black; -fx-border-width: 0 0 0 1;" BorderPane.alignment="CENTER" />
+         </right>
+         <center>
+            <BorderPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+               <center>
+                  <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #905935; -fx-border-width: 1 0 0 0; -fx-border-color: black;" BorderPane.alignment="CENTER">
+                     <content>
+                        <VBox fx:id="listaCards" alignment="TOP_CENTER" prefWidth="532.0" spacing="30.0" style="-fx-background-color: #905935;">
+                           <opaqueInsets>
+                              <Insets />
+                           </opaqueInsets>
+                           <padding>
+                              <Insets top="30.0" />
+                           </padding>
+                        </VBox>
+                     </content>
+                  </ScrollPane>
+               </center>
+               <top>
+                  <HBox alignment="CENTER" prefHeight="26.0" prefWidth="546.0" style="-fx-background-color: #4B2E1B;" BorderPane.alignment="CENTER">
+                     <children>
+                        <Region prefHeight="26.0" prefWidth="12.0" />
+                        <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#criarFicha" prefHeight="12.0" prefWidth="90.0" style="-fx-background-color: rgba(0,0,0,0.5);" text="+ Nova Ficha" textFill="WHITE">
+                           <padding>
+                              <Insets bottom="1.0" left="1.0" right="1.0" />
+                           </padding>
+                        </Button>
+                        <Region prefHeight="26.0" prefWidth="8.0" />
+                        <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjuda" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(0,0,0,0.5);" text="?" textFill="WHITE">
+                           <font>
+                              <Font size="7.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </HBox>
+               </top>
+            </BorderPane>
+         </center>
+      </BorderPane>
+   </children>
+</VBox>
