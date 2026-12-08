@@ -11,7 +11,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-image: url('file:///C:/Users/PC/IdeaProjects/SimpleRPG/src/img/loginBackground.jpeg'); -fx-background-size: 100%; -fx-background-repeat: no-repeat; -fx-border-color: #769826; -fx-background-position: center;" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.LoginController">
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-image: url('https://github.com/Ikeegh/RPG-Beginners/blob/main/src/img/loginBackground.jpeg?raw=true'); -fx-background-size: 100%; -fx-background-repeat: no-repeat; -fx-border-color: #769826; -fx-background-position: center;" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.LoginController">
    <children>
       <HBox alignment="TOP_RIGHT" prefHeight="100.0" prefWidth="200.0">
          <children>

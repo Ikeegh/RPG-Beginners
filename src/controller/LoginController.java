@@ -5,6 +5,12 @@ import javafx.scene.control.Alert;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import modelo.Usuario;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
+import util.Navegador;
+import util.Sessao;
+
+import java.io.IOException;
 
 import java.util.Optional;
 
@@ -31,10 +37,31 @@ public class LoginController {
             return;
         }
 
-        System.out.println("Logado: " + resultado.get());
+        Sessao.entrar(resultado.get());
+        Navegador.irPara(usuario, "/sessao.fxml");
     }
 
     private void aviso(String mensagem) {
         new Alert(Alert.AlertType.WARNING, mensagem).showAndWait();
+    }
+
+    @FXML
+    private void abrirRegistro() {
+        try {
+            Parent raiz = FXMLLoader.load(getClass().getResource("/registro.fxml"));
+            usuario.getScene().setRoot(raiz);
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    @FXML
+    private void abrirSessao() {
+        try {
+            Parent raiz = FXMLLoader.load(getClass().getResource("/sessao.fxml"));
+            usuario.getScene().setRoot(raiz);
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }
     }
 }

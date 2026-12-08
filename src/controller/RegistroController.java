@@ -33,7 +33,7 @@ public class RegistroController {
         try {
             usuarios.criar(nome, senha);
         } catch (IllegalArgumentException e) {
-            aviso(Alert.AlertType.WARNING, e.getMessage()); // "Esse nome de usuário já existe."
+            aviso(Alert.AlertType.WARNING, e.getMessage());
             return;
         }
 

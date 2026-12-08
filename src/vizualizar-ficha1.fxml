@@ -1,0 +1,687 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.VisualizarFichaController">
+   <top>
+      <HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="73.0" prefWidth="600.0" style="-fx-background-image: url('https://github.com/Ikeegh/RPG-Beginners/blob/main/src/img/PerfilFicha.jpeg?raw=true'); -fx-background-position: center; -fx-background-size: 170%;" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="CENTER" prefHeight="95.0" prefWidth="601.0">
+               <children>
+                  <HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="73.0" prefWidth="601.0" spacing="5.0">
+                     <children>
+                        <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="100.0" spacing="10.0">
+                           <children>
+                              <Label fx:id="lblJogador" text="Jogador" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="17.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lblHp" text="HP" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="17.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="100.0" spacing="10.0">
+                           <children>
+                              <Label fx:id="lblNome" text="Nome" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="17.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lblDefesa" text="Defesa" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="17.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </VBox>
+                        <VBox alignment="CENTER_LEFT" prefHeight="56.0" prefWidth="189.0" spacing="10.0">
+                           <children>
+                              <Label fx:id="lblNivel" text="Nível" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="17.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lblPontosRestantes" prefHeight="24.0" prefWidth="178.0" text="Pontos a distribuir: 50" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="17.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </VBox>
+                        <Region prefHeight="56.0" prefWidth="58.0" />
+                        <HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="127.0" prefWidth="131.0" spacing="5.0" style="-fx-background-color: #cc7f4a; -fx-border-color: #4B2E1B; -fx-border-width: 1 2 1 2;">
+                           <children>
+                              <Button mnemonicParsing="false" onAction="#irParaPagina2" style="-fx-background-color: rgba(0,0,0,0.5); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 10;" text="-&gt; Pag.2" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="12.0" />
+                                 </font>
+                              </Button>
+                              <Button mnemonicParsing="false" onAction="#voltar" style="-fx-background-color: rgba(0,0,0,0.5); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 10;" text="Fechar" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="12.0" />
+                                 </font>
+                              </Button>
+                           </children>
+                        </HBox>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                     <padding>
+                        <Insets left="10.0" />
+                     </padding>
+                  </HBox>
+               </children>
+            </VBox>
+         </children></HBox>
+   </top>
+   <center>
+      <BorderPane maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="189.0" prefWidth="379.0" BorderPane.alignment="CENTER_LEFT">
+         <center>
+            <HBox alignment="CENTER_RIGHT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="199.0" prefWidth="393.0" style="-fx-border-color: BLACK; -fx-background-color: #905935;" BorderPane.alignment="CENTER">
+               <children>
+                  <VBox alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="167.0" prefWidth="167.0">
+                     <children>
+                        <HBox alignment="CENTER_LEFT" prefHeight="33.0" prefWidth="601.0" spacing="10.0">
+                           <children>
+                              <CheckBox fx:id="chkLuta" mnemonicParsing="false" style="-fx-background-color: rgba(0,0,0,0.3); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 0 6 6 0;" text="Luta(FOR)" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </CheckBox>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaLuta" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?">
+                                 <font>
+                                    <Font size="7.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="-10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Label fx:id="totalLuta" text="Total:" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="601.0" spacing="10.0">
+                           <children>
+                              <CheckBox fx:id="chkAgilidade" mnemonicParsing="false" style="-fx-background-color: rgba(0,0,0,0.3); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 0 6 6 0;" text="Agilidade(DES)" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </CheckBox>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaAgilidade" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?">
+                                 <font>
+                                    <Font size="7.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="-10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Label fx:id="totalAgilidade" text="Total:" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="601.0" spacing="10.0">
+                           <children>
+                              <CheckBox fx:id="chkDrama" mnemonicParsing="false" style="-fx-background-color: rgba(0,0,0,0.3); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 0 6 6 0;" text="Drama(CAR)" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </CheckBox>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaDrama" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?">
+                                 <font>
+                                    <Font size="7.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="-10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Label fx:id="totalDrama" text="Total:" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="601.0" spacing="10.0">
+                           <children>
+                              <CheckBox fx:id="chkAtletismo" mnemonicParsing="false" style="-fx-background-color: rgba(0,0,0,0.3); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 0 6 6 0;" text="Atletismo(FOR)" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </CheckBox>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaAtletismo" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?">
+                                 <font>
+                                    <Font size="7.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="-10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Label fx:id="totalAtletismo" text="Total:" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="601.0" spacing="10.0">
+                           <children>
+                              <CheckBox fx:id="chkPercepcao" mnemonicParsing="false" style="-fx-background-color: rgba(0,0,0,0.3); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 0 6 6 0;" text="Percepção(SAB)" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </CheckBox>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaPercepcao" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?">
+                                 <font>
+                                    <Font size="7.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="-10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Label fx:id="totalPercepcao" text="Total:" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </HBox>
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER" minHeight="-Infinity" minWidth="-Infinity" prefHeight="196.0" prefWidth="195.0">
+                     <children>
+                        <HBox alignment="CENTER_LEFT" prefHeight="33.0" prefWidth="601.0" spacing="10.0">
+                           <children>
+                              <CheckBox fx:id="chkAutoridade" mnemonicParsing="false" style="-fx-background-color: rgba(0,0,0,0.3); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 0 6 6 0;" text="Autoridade(CAR)" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </CheckBox>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaAutoridade" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?">
+                                 <font>
+                                    <Font size="7.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="-10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Label fx:id="totalAutoridade" text="Total:" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="601.0" spacing="10.0">
+                           <children>
+                              <CheckBox fx:id="chkIntuicao" mnemonicParsing="false" style="-fx-background-color: rgba(0,0,0,0.3); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 0 6 6 0;" text="Intuição(SAB)" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </CheckBox>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaIntuicao" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?">
+                                 <font>
+                                    <Font size="7.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="-10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Label fx:id="totalIntuicao" text="Total:" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="601.0" spacing="10.0">
+                           <children>
+                              <CheckBox fx:id="chkResistencia" mnemonicParsing="false" style="-fx-background-color: rgba(0,0,0,0.3); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 0 6 6 0;" text="Resistência(CON)" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </CheckBox>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaResistencia" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?">
+                                 <font>
+                                    <Font size="7.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="-10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Label fx:id="totalResistencia" text="Total:" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="601.0" spacing="10.0">
+                           <children>
+                              <CheckBox fx:id="chkInvestigacao" mnemonicParsing="false" style="-fx-background-color: rgba(0,0,0,0.3); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 0 6 6 0;" text="Investigação (INT)" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </CheckBox>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaInvestigacao" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?">
+                                 <font>
+                                    <Font size="7.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="-10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Label fx:id="totalInvestigacao" text="Total:" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" layoutX="10.0" layoutY="10.0" prefHeight="33.0" prefWidth="601.0" spacing="10.0">
+                           <children>
+                              <CheckBox fx:id="chkPontaria" mnemonicParsing="false" style="-fx-background-color: rgba(0,0,0,0.3); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 0 6 6 0;" text="Pontaria(DES)" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </CheckBox>
+                              <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaPontaria" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5); -fx-border-radius: 5; -fx-background-radius: 5;" text="?">
+                                 <font>
+                                    <Font size="7.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets left="-10.0" />
+                                 </HBox.margin>
+                              </Button>
+                              <Label fx:id="totalPontaria" text="Total:" textFill="WHITE">
+                                 <font>
+                                    <Font name="Comic Sans MS" size="10.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+               <BorderPane.margin>
+                  <Insets />
+               </BorderPane.margin>
+            </HBox>
+         </center>
+         <top>
+            <HBox alignment="CENTER" prefHeight="12.0" prefWidth="379.0" spacing="3.0" style="-fx-background-color: #4B2E1B;" BorderPane.alignment="CENTER">
+               <children>
+                  <Label alignment="CENTER" prefHeight="20.0" prefWidth="54.0" style="-fx-background-color: rgba(0,0,0,0.5); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 10;" text="Perícias" textFill="WHITE">
+                     <font>
+                        <Font name="Comic Sans MS" size="12.0" />
+                     </font></Label>
+                  <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaPericias" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5);" text="?">
+                     <font>
+                        <Font size="7.0" />
+                     </font>
+                  </Button>
+               </children>
+            </HBox>
+         </top></BorderPane>
+   </center>
+   <bottom>
+      <VBox maxHeight="-Infinity" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="113.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="CENTER" prefHeight="27.0" prefWidth="587.0" style="-fx-background-color: #4B2E1B;">
+               <children>
+                  <Label alignment="CENTER" prefHeight="27.0" prefWidth="108.0" style="-fx-background-color: rgba(0,0,0,0.5); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 10;" text="Inventário" textFill="WHITE">
+                     <font>
+                        <Font name="Comic Sans MS" size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <ScrollPane hbarPolicy="NEVER" prefHeight="92.0" prefWidth="603.0" style="-fx-background-color: #4B2E1B;" vbarPolicy="ALWAYS">
+               <content>
+                  <TextArea fx:id="txtInventario" prefHeight="85.0" prefWidth="586.0" wrapText="true" />
+               </content></ScrollPane>
+         </children>
+      </VBox>
+   </bottom>
+   <left>
+      <VBox prefHeight="216.0" prefWidth="221.0" BorderPane.alignment="CENTER">
+         <children>
+            <HBox alignment="CENTER" prefHeight="39.0" prefWidth="213.0" style="-fx-background-color: #4B2E1B;">
+               <children>
+                  <Label alignment="CENTER" maxWidth="1.7976931348623157E308" prefHeight="20.0" prefWidth="63.0" style="-fx-background-color: rgba(0,0,0,0.5); -fx-border-color: black; -fx-background-radius: 10; -fx-border-radius: 10;" text="Atributos" textAlignment="CENTER" textFill="WHITE">
+                     <font>
+                        <Font name="Comic Sans MS" size="12.0" />
+                     </font></Label>
+                  <Button maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarAjudaAtributos" prefHeight="0.0" prefWidth="0.0" style="-fx-background-color: rgba(255,255,255,0.5);" text="?">
+                     <font>
+                        <Font size="7.0" />
+                     </font>
+                  </Button>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="231.0" prefWidth="221.0" spacing="5.0" style="-fx-border-color: black; -fx-border-width: 1 0 1 1; -fx-background-image: url('https://github.com/Ikeegh/RPG-Beginners/blob/main/src/img/PerfilFicha.jpeg?raw=true'); -fx-background-size: 1000%; -fx-background-position: center;">
+               <children>
+                  <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+                     <children>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="65.0" prefWidth="101.0" style="-fx-background-color: rgba(255,0,0,0.8); -fx-background-radius: 10; -fx-border-color: red; -fx-border-radius: 10;">
+                                 <children>
+                                    <Label alignment="CENTER" text="Força">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="11.0" />
+                                       </font>
+                                    </Label>
+                                    <HBox alignment="CENTER" prefHeight="31.0" prefWidth="112.0">
+                                       <children>
+                                          <Button fx:id="btnMenosForca" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="22.0" prefWidth="28.0" style="-fx-background-color: white;" text="-">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                          <Region layoutX="240.0" layoutY="10.0" prefHeight="48.0" prefWidth="10.0" />
+                                          <TextField fx:id="txtForca" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="22.0" prefWidth="45.0">
+                                             <font>
+                                                <Font size="6.0" />
+                                             </font>
+                                          </TextField>
+                                          <Region prefHeight="48.0" prefWidth="10.0" />
+                                          <Button fx:id="btnMaisForca" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="0.0" prefWidth="21.0" style="-fx-background-color: white;" text="+">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                       </children>
+                                       <padding>
+                                          <Insets left="2.0" right="2.0" />
+                                       </padding>
+                                    </HBox>
+                                    <Text fx:id="modForca" strokeType="OUTSIDE" strokeWidth="0.0" text="Mod. ">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="12.0" />
+                                       </font>
+                                    </Text>
+                                 </children>
+                                 <padding>
+                                    <Insets left="5.0" right="5.0" />
+                                 </padding>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="65.0" prefWidth="102.0" style="-fx-background-color: rgba(200,100,10,0.9); -fx-border-color: darkorange; -fx-border-radius: 10; -fx-background-radius: 10;">
+                                 <children>
+                                    <Label alignment="CENTER" text="Constituição">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="11.0" />
+                                       </font>
+                                    </Label>
+                                    <HBox alignment="CENTER" prefHeight="31.0" prefWidth="112.0">
+                                       <children>
+                                          <Button fx:id="btnMenosConstituicao" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="22.0" prefWidth="28.0" style="-fx-background-color: white;" text="-">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                          <Region layoutX="240.0" layoutY="10.0" prefHeight="48.0" prefWidth="10.0" />
+                                          <TextField fx:id="txtConstituicao" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="22.0" prefWidth="45.0">
+                                             <font>
+                                                <Font size="6.0" />
+                                             </font>
+                                          </TextField>
+                                          <Region prefHeight="48.0" prefWidth="10.0" />
+                                          <Button fx:id="btnMaisConstituicao" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="21.0" prefWidth="0.0" style="-fx-background-color: white;" text="+">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                       </children>
+                                    </HBox>
+                                    <Text fx:id="modConstituicao" strokeType="OUTSIDE" strokeWidth="0.0" text="Mod. ">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="12.0" />
+                                       </font>
+                                    </Text>
+                                 </children>
+                                 <padding>
+                                    <Insets left="5.0" right="5.0" />
+                                 </padding>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="65.0" prefWidth="101.0" style="-fx-background-color: rgba(20,200,20,0.8); -fx-border-color: lightgreen; -fx-border-radius: 10; -fx-background-radius: 10;">
+                                 <children>
+                                    <Label alignment="CENTER" text="Sabedoria">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="11.0" />
+                                       </font>
+                                    </Label>
+                                    <HBox alignment="CENTER" prefHeight="31.0" prefWidth="112.0">
+                                       <children>
+                                          <Button fx:id="btnMenosSabedoria" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="22.0" prefWidth="28.0" style="-fx-background-color: white;" text="-">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                          <Region layoutX="240.0" layoutY="10.0" prefHeight="48.0" prefWidth="10.0" />
+                                          <TextField fx:id="txtSabedoria" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="22.0" prefWidth="45.0">
+                                             <font>
+                                                <Font size="6.0" />
+                                             </font>
+                                          </TextField>
+                                          <Region prefHeight="48.0" prefWidth="10.0" />
+                                          <Button fx:id="btnMaisSabedoria" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="22.0" prefWidth="3.0" style="-fx-background-color: white;" text="+">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                       </children>
+                                    </HBox>
+                                    <Text fx:id="modSabedoria" strokeType="OUTSIDE" strokeWidth="0.0" text="Mod. ">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="12.0" />
+                                       </font>
+                                    </Text>
+                                 </children>
+                                 <padding>
+                                    <Insets left="5.0" right="5.0" />
+                                 </padding>
+                              </VBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+                  <VBox alignment="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="100.0">
+                     <children>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="65.0" prefWidth="101.0" style="-fx-background-color: rgba(255,255,0,0.8); -fx-border-color: yellow; -fx-background-radius: 10; -fx-border-radius: 10;">
+                                 <children>
+                                    <Label alignment="CENTER" text="Destreza">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="11.0" />
+                                       </font>
+                                    </Label>
+                                    <HBox alignment="CENTER" prefHeight="31.0" prefWidth="112.0">
+                                       <children>
+                                          <Button fx:id="btnMenosDestreza" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="22.0" prefWidth="28.0" style="-fx-background-color: white;" text="-">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                          <Region layoutX="240.0" layoutY="10.0" prefHeight="48.0" prefWidth="10.0" />
+                                          <TextField fx:id="txtDestreza" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="22.0" prefWidth="45.0">
+                                             <font>
+                                                <Font size="6.0" />
+                                             </font>
+                                          </TextField>
+                                          <Region prefHeight="48.0" prefWidth="10.0" />
+                                          <Button fx:id="btnMaisDestreza" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="0.0" prefWidth="21.0" style="-fx-background-color: white;" text="+">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                       </children>
+                                    </HBox>
+                                    <Text fx:id="modDestreza" strokeType="OUTSIDE" strokeWidth="0.0" text="Mod. ">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="12.0" />
+                                       </font>
+                                    </Text>
+                                 </children>
+                                 <padding>
+                                    <Insets left="5.0" right="5.0" />
+                                 </padding>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="65.0" prefWidth="101.0" style="-fx-background-color: rgba(100,180,255,0.8); -fx-border-color: lightblue; -fx-border-radius: 10; -fx-background-radius: 10;">
+                                 <children>
+                                    <Label alignment="CENTER" text="Inteligência">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="11.0" />
+                                       </font>
+                                    </Label>
+                                    <HBox alignment="CENTER" prefHeight="31.0" prefWidth="112.0">
+                                       <children>
+                                          <Button fx:id="btnMenosInteligencia" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="22.0" prefWidth="28.0" style="-fx-background-color: white;" text="-">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                          <Region layoutX="240.0" layoutY="10.0" prefHeight="48.0" prefWidth="10.0" />
+                                          <TextField fx:id="txtInteligencia" prefHeight="22.0" prefWidth="45.0">
+                                             <font>
+                                                <Font size="6.0" />
+                                             </font>
+                                          </TextField>
+                                          <Region prefHeight="48.0" prefWidth="10.0" />
+                                          <Button fx:id="btnMaisInteligencia" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="21.0" prefWidth="0.0" style="-fx-background-color: white;" text="+">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                       </children>
+                                    </HBox>
+                                    <Text fx:id="modInteligencia" strokeType="OUTSIDE" strokeWidth="0.0" text="Mod. ">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="12.0" />
+                                       </font>
+                                    </Text>
+                                 </children>
+                                 <padding>
+                                    <Insets left="5.0" right="5.0" />
+                                 </padding>
+                              </VBox>
+                           </children>
+                        </HBox>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="65.0" prefWidth="101.0" style="-fx-background-color: rgba(100,100,255,0.9); -fx-background-radius: 10; -fx-border-color: darkviolet; -fx-border-radius: 10;">
+                                 <children>
+                                    <Label alignment="CENTER" text="Carisma">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="11.0" />
+                                       </font>
+                                    </Label>
+                                    <HBox alignment="CENTER" prefHeight="31.0" prefWidth="112.0">
+                                       <children>
+                                          <Button fx:id="btnMenosCarisma" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="22.0" prefWidth="28.0" style="-fx-background-color: white;" text="-">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                          <Region layoutX="240.0" layoutY="10.0" prefHeight="48.0" prefWidth="10.0" />
+                                          <TextField fx:id="txtCarisma" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="22.0" prefWidth="45.0">
+                                             <font>
+                                                <Font size="6.0" />
+                                             </font>
+                                          </TextField>
+                                          <Region prefHeight="48.0" prefWidth="10.0" />
+                                          <Button fx:id="btnMaisCarisma" maxHeight="-Infinity" maxWidth="-Infinity" mnemonicParsing="false" prefHeight="0.0" prefWidth="21.0" style="-fx-background-color: white;" text="+">
+                                             <font>
+                                                <Font size="10.0" />
+                                             </font>
+                                          </Button>
+                                       </children>
+                                    </HBox>
+                                    <Text fx:id="modCarisma" strokeType="OUTSIDE" strokeWidth="0.0" text="Mod. ">
+                                       <font>
+                                          <Font name="Comic Sans MS" size="12.0" />
+                                       </font>
+                                    </Text>
+                                 </children>
+                                 <padding>
+                                    <Insets left="5.0" right="5.0" />
+                                 </padding>
+                              </VBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+            </HBox>
+         </children>
+      </VBox>
+   </left>
+</BorderPane>
