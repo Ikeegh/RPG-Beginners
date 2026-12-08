@@ -198,6 +198,34 @@ public class VisualizarFichaController {
         Navegador.irPara(lblNome, "/sessao.fxml");
     }
 
+    @FXML
+    private void editar() {
+        TextField campoNome = new TextField(ficha.nome());
+        TextArea campoDescricao = new TextArea(ficha.descricao());
+        campoDescricao.setWrapText(true);
+        campoDescricao.setPrefRowCount(4);
+
+        Dialog<ButtonType> dialogo = new Dialog<>();
+        dialogo.setTitle("Editar ficha");
+        dialogo.getDialogPane().setContent(
+                new VBox(8, new Label("Nome"), campoNome, new Label("Descrição"), campoDescricao));
+        dialogo.getDialogPane().getButtonTypes().addAll(ButtonType.OK, ButtonType.CANCEL);
+
+        if (dialogo.showAndWait().orElse(ButtonType.CANCEL) != ButtonType.OK) {
+            return;
+        }
+        String nome = campoNome.getText().trim();
+        if (nome.isEmpty() || nome.length() > 30) {
+            new Alert(Alert.AlertType.WARNING,
+                    "O nome é obrigatório e pode ter no máximo " + 30 + " caracteres.").showAndWait();
+            return;
+        }
+        String descricao = campoDescricao.getText().trim();
+        fichas.atualizar(ficha.id(), nome, descricao);
+        ficha = new Ficha(ficha.id(), ficha.donoId(), nome, descricao, ficha.hpAtual(), ficha.hpMax());
+        atualizarTela();
+    }
+
     // A TELA DAS 1000 (MIL) AJUDAS
 
     @FXML
