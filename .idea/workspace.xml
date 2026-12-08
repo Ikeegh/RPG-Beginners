@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="96d422e3-50da-4501-9c80-29756113aba8" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="596feb7c-e4cf-4349-be9a-8a0dbb72c879" value="" />
+    </colors>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="FxmlFile" />
+        <option value="Class" />
+        <option value="Interface" />
+      </list>
+    </option>
+  </component>
+  <component name="KubernetesApiProvider">{}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0003599290081278" />
+      <entry key="MS500" value="1.204759177389272" />
+      <entry key="S2" value="1.6867108897066894" />
+      <entry key="S5" value="2.20791818220105" />
+      <entry key="S10" value="3.044485866648134" />
+      <entry key="S30" value="4.540337294303286" />
+      <entry key="S60" value="5.181569413525269" />
+      <entry key="M2" value="5.565434365181515" />
+      <entry key="M5" value="5.819693845217959" />
+      <entry key="M10" value="5.947925301340241" />
+      <entry key="M15" value="6.285938498557343" />
+      <entry key="M30" value="9.329126945972266" />
+      <entry key="H1" value="17.309313878483472" />
+      <entry key="H2" value="30.593103148286975" />
+      <entry key="H4" value="53.78301963683426" />
+      <entry key="D1" value="164.8835648410787" />
+      <entry key="W1" value="234.2231034711336" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.1273888630559067E-124" />
+      <entry key="MS500" value="1.8431869049274935E-25" />
+      <entry key="S2" value="6.552278432732914E-7" />
+      <entry key="S5" value="0.0033616843909503747" />
+      <entry key="S10" value="0.05798003441660218" />
+      <entry key="S30" value="0.38704324269493195" />
+      <entry key="S60" value="0.6221279954277352" />
+      <entry key="M2" value="0.7887509083532376" />
+      <entry key="M5" value="0.9094600687257435" />
+      <entry key="M10" value="0.9606962706921066" />
+      <entry key="M15" value="1.0249397134223528" />
+      <entry key="M30" value="1.5016945828928137" />
+      <entry key="H1" value="2.8192369825090533" />
+      <entry key="H2" value="4.976383692634871" />
+      <entry key="H4" value="7.919246053460049" />
+      <entry key="D1" value="19.724306520455155" />
+      <entry key="W1" value="27.26347872953585" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6417129487814521" />
+      <entry key="MS500" value="0.9152652315190276" />
+      <entry key="S2" value="1.1045217004427725" />
+      <entry key="S5" value="1.7476249471072611" />
+      <entry key="S10" value="2.7597229345241274" />
+      <entry key="S30" value="4.728253048722125" />
+      <entry key="S60" value="5.680358897822843" />
+      <entry key="M2" value="6.284596425187141" />
+      <entry key="M5" value="6.699091079528731" />
+      <entry key="M10" value="6.893144970715781" />
+      <entry key="M15" value="7.300258208784782" />
+      <entry key="M30" value="10.824337793577245" />
+      <entry key="H1" value="20.123471770290386" />
+      <entry key="H2" value="35.5651064934074" />
+      <entry key="H4" value="61.69838980925732" />
+      <entry key="D1" value="184.60586830211676" />
+      <entry key="W1" value="261.48617126592393" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Mvzkd7EkMd5hMe0wdxS51Sbi46" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/PC/IdeaProjects/SimpleRPG/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.JavaFX&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\PC\IdeaProjects\SimpleRPG\src" />
+      <recent name="C:\Users\PC\IdeaProjects\SimpleRPG\src\controller" />
+      <recent name="C:\Users\PC\IdeaProjects\SimpleRPG\src\img" />
+      <recent name="C:\Users\PC\IdeaProjects\SimpleRPG\src\modelo" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="modelo" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" singleton="false" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="SimpleRPG" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="96d422e3-50da-4501-9c80-29756113aba8" name="Changes" comment="" />
+      <created>1796245974646</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796245974646</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.RuntimeException" package="java.lang" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
