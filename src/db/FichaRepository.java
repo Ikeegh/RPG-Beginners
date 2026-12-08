@@ -220,4 +220,17 @@ public class FichaRepository implements RepositorioExcluivel<Ficha> {
             throw new RuntimeException(e);
         }
     }
+
+    public void atualizar(long fichaId, String nome, String descricao) {
+        try (Connection c = Banco.conectar();
+             PreparedStatement ps = c.prepareStatement(
+                     "UPDATE ficha SET nome = ?, descricao = ? WHERE id = ?")) {
+            ps.setString(1, nome);
+            ps.setString(2, descricao);
+            ps.setLong(3, fichaId);
+            ps.executeUpdate();
+        } catch (SQLException e) {
+            throw new RuntimeException(e);
+        }
+    }
 }
